@@ -1,8 +1,11 @@
-"""CLI entry point for py-demo using Typer."""
+"""CLI entry point for py_demo using Typer."""
 
 import typer
 
-app = typer.Typer(name="py-demo", help="A simple CLI application")
+from . import __version__
+from .pkg2.work import Work
+
+app = typer.Typer(name="py_demo", help="A simple CLI application", add_completion=False)
 
 
 @app.command()
@@ -14,8 +17,15 @@ def hello(name: str = "World"):
 @app.command()
 def version():
     """Show version information."""
-    from . import __version__
-    typer.echo(f"py-demo version {__version__}")
+    typer.echo(f"py_demo version {__version__}")
+
+
+@app.command()
+def add(a: int, b: int):
+    """Add two numbers using Work.test_add."""
+    work = Work()
+    result = work.test_add(a, b)
+    typer.echo(f"{a} + {b} = {result}")
 
 
 def main():
