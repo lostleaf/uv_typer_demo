@@ -1,4 +1,4 @@
-# py_demo
+# uv_typer_demo
 
 A simple CLI application built with Typer.
 
@@ -20,21 +20,21 @@ After installation, you can use the CLI directly:
 
 ```bash
 # Show help
-py_demo --help
+uv_typer_demo --help
 
 # Say hello
-py_demo hello --name "Claude"
+uv_typer_demo hello --name "Claude"
 
 # Show version
-py_demo version
+uv_typer_demo version
 ```
 
 ## Library Usage
 
-You can also use py_demo as a library in your Python projects:
+You can also use uv_typer_demo as a library in your Python projects:
 
 ```python
-from py_demo.pkg2.work import Work
+from uv_typer_demo.pkg2.work import Work
 
 # Create a Work instance
 work = Work()
@@ -52,7 +52,7 @@ See the complete example in `examples/library_usage.py`.
 
 ```
 src/
-  py_demo/
+  uv_typer_demo/
     __init__.py
     cli.py          # CLI entry point
     pkg/
@@ -67,5 +67,5 @@ pyproject.toml      # Project configuration
 ### Commands
 
 - `uv sync` - Install/update dependencies
-- `uv run py_demo` - Run CLI in development
+- `uv run uv_typer_demo` - Run CLI in development
 - `uv build` - Build the package

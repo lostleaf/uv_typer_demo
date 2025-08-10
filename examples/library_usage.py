@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Example showing how to use py_demo as a library."""
+"""Example showing how to use uv_typer_demo as a library."""
 
 
-# Import py_demo as a library
-from py_demo.pkg2.work import Work
+# Import uv_typer_demo as a library
+from uv_typer_demo.pkg2.work import Work
 
 
 def main():
-    """Demonstrate using py_demo as a library."""
-    print("Using py_demo as a library")
+    """Demonstrate using uv_typer_demo as a library."""
+    print("Using uv_typer_demo as a library")
     print("=" * 30)
 
     # Create a Work instance
